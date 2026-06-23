@@ -1,13 +1,13 @@
 # Report Generator
 Simple report generator made in COBOL
 
-## Funcionalities
+## Functionalities
 - Generation of structured reports
     
 
 ## Repository Structure
 - pay.cbl: COBOL source code made to generate reports
-- pay.jcl: JCL to execute the Report Generator in z/OS enviroment
+- pay.jcl: JCL to execute the Report Generator in z/OS Environment
 - data: file containing sample data
 
 ## License
